@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "count": 133,
+  "files": {
+    "frames/cmt_locket.png": {
+      "size": 671639,
+      "sha256": "bd729d057f2a502332eacd360be4a7db57b5c1a9c2a5df2d3457368cc6e196cd"
+    },
+    "frames/frame_ba_khi.png": {
+      "size": 1210857,
+      "sha256": "8bc60809bf4f89e96fc90d4bf1bdab050f862bee51cc7feac45c4561bfdcd850"
+    },
+    "frames/hom_nay_an_gi.png": {
+      "size": 423665,
+      "sha256": "fbc422833630054398d8cd8b0229349b090208673314eea4170fabaed236c20b"
+    },
+    "frames/khung_anh_o_kitty_v_sao.png": {
+      "size": 281148,
+      "sha256": "4ab99eba559a1c4f1047a0c0584045873d06d846405c982b083aa197e98c70e2"
+    },
+    "frames/khung_doraemon_shinchan_kitty.png": {
+      "size": 688238,
+      "sha256": "07c52e3eb8f955f3579f6d6e1066160fd549057515d81afc89c98e7e8cbb1442"
+    },
+    "frames/khung_hello_kitty_h_ng_pastel.png": {
+      "size": 761778,
+      "sha256": "86a681490ee761266e9cbcc6f82232354a67881d5f9be749b1f630eadc89d128"
+    },
+    "frames/khung_hello_kitty_pastel_ng_t_ng_o.png": {
+      "size": 653304,
+      "sha256": "b633b74a78bbff686e2702ccda89c456f1327fdf62952d965abdd5a2ba63286d"
+    },
+    "frames/khung_kh_ng_gian_xanh_pastel.png": {
+      "size": 260304,
+      "sha256": "a9dc4a487760dd128f18a5d03138ec85a584ce1628c7ba1e41a4422f27b430ac"
+    },
+    "frames/khung_nh_hoa_pastel_vi_n_xanh_m_nh.png": {
+      "size": 331692,
+      "sha256": "deb37eb9f89e766183561582e8e56e793ff791117e2360ae01cdcd6972ca1612"
+    },
+    "frames/khung_nh_n_pastel_vi_n_ren.png": {
+      "size": 512672,
+      "sha256": "7c8838042464644f9649984d79f9f7f475eb81fabd6c8c23d3a9e3c57f64a2b7"
+    },
+    "frames/khung_nh_pastel_vi_n_s_h_i_c_u.png": {
+      "size": 310102,
+      "sha256": "22da1adf3ba0bc62af7bfda598c1f52968b0c0ff92c1c59954e854891d0a0940"
+    },
+    "frames/khung_nh_shin_chan_vi_n_m_nh.png": {
+      "size": 612671,
+      "sha256": "09da557378bbe5c0c9a71ba872da827cb175e84211c461e909b626ee1f8c6124"
+    },
+    "frames/khung_nh_vu_ng_m_ng_nh_n_b_c.png": {
+      "size": 741111,
+      "sha256": "5b9345bd5a4f108fb9fca8eac8298e0a026e8ac53cfb22417a6a914fd6ec8d2e"
+    },
+    "frames/khung_vu_ng_ng_i_sao_h_ng_pastel.png": {
+      "size": 411971,
+      "sha256": "d582c494a7f59f4361618052fbea8564540fffb9c07bd78e2e9c56b1d9657301"
+    },
+    "frames/khung_xanh_v_tay_sao_v_ng.png": {
+      "size": 277306,
+      "sha256": "37fae91d65a80f711e7758607348e1099498e99815eaa1388ff690621ab71686"
+    },
+    "frames/pb_cortis_4cut.png": {
+      "size": 927807,
+      "sha256": "40d0eb3900830fe9488167162e4318591fb5d126fb1ddbf4a49d6a09f530b352"
+    },
+    "frames/pb_cortis_v1.png": {
+      "size": 630869,
+      "sha256": "e25b9bb2e2a1cabb1c06e726e9abab5cc749df25cdd9b9852c7d0b8c9f51166e"
+    },
+    "frames/pb_cortis_v2.png": {
+      "size": 243515,
+      "sha256": "9c9054a0674bb6ceee8692e02be6f9953e35e81933e77ca0339006ecc704066f"
+    },
+    "frames/pb_denim_ripped_2x2.png": {
+      "size": 1296186,
+      "sha256": "fad7b0761917b9b549f0fe5ed6f8ccbb4c81356932b32aa4bb0765c899851c10"
+    },
+    "frames/pb_ech_xanh.png": {
+      "size": 186243,
+      "sha256": "3a1e9546bf55e046e6759e458778b4760ef9e240c9775e4219d78387fc8b481d"
+    },
+    "frames/pb_galaxy.png": {
+      "size": 1214932,
+      "sha256": "4d51ba64747daa1cf9262bb70a85f9e401a482317a4e6b3d20524aa77978e767"
+    },
+    "frames/pb_holo_4cut.png": {
+      "size": 1257629,
+      "sha256": "f1cf308703ad0061ce5485cd5938248a257e55a40bf787042b5c1f90fbfd8d71"
+    },
+    "frames/pb_meo_dang_yeu_4cut.png": {
+      "size": 628791,
+      "sha256": "48d752eac2adf430fb9d71ed4bc203af9ec29a90d434f3f1e7bd06cda1aafc7d"
+    },
+    "frames/pb_photobooth_4cut.png": {
+      "size": 937342,
+      "sha256": "46fe7e6ca66a96f097f1ab076c2af8bc558be8e9df8aab89344bfd35b0ceb260"
+    },
+    "frames/pb_photobooth_classic.png": {
+      "size": 400379,
+      "sha256": "8ae9bb8b1d61375fa59a6b289c1106843a7324cabbdeebbd2144bbbcbe49da3b"
+    },
+    "frames/pb_photobooth_cute.png": {
+      "size": 1095448,
+      "sha256": "1f307c5e9e9fd804d17f7a1eea7cba4cc7dc77774cbedf37c7f3b0dfa369f5d6"
+    },
+    "frames/pb_photobooth_hello_kitty.png": {
+      "size": 98501,
+      "sha256": "c9b1d674aa68bb1f67fae767b1d1e93a7865c9357f22abfd21069964d4186a2b"
+    },
+    "frames/pb_ripped_paper_4cut.png": {
+      "size": 1280162,
+      "sha256": "2466691b180a9ed1441ec0aed348a2ffc5352527eaceb1bd66c03d4826195567"
+    },
+    "frames/pb_scrapbook_ripped_4cut.png": {
+      "size": 1334440,
+      "sha256": "5b08e726006355bf60c8f093004a2fb2315186890d31a216926e48cdc14d81b2"
+    },
+    "frames/pb_shinchan_4cut.png": {
+      "size": 939227,
+      "sha256": "925caa3dd5d37ea7506849925b3b74a6677c649cd259382d36e5e90fbf579b14"
+    },
+    "frames/pb_single_denim_ripped.png": {
+      "size": 1535443,
+      "sha256": "872a0cc53a7b59b0942b59e3cf991b0a585bed2083d1aab00b44c9a1a085c9ad"
+    },
+    "frames/pb_single_film_nostalgia.png": {
+      "size": 1202161,
+      "sha256": "3395d593593bd8f8dda8ae62dd45dead83f57a8e27646888fad5360b38a872f4"
+    },
+    "frames/pb_single_y2k_silver_holo.png": {
+      "size": 1290064,
+      "sha256": "c33a254abe46c0498519535f196854f7546366bdf1f524dc92342b3cc3815f92"
+    },
+    "frames/pb_strawberry.png": {
+      "size": 1066075,
+      "sha256": "0df962142e1c0048dcc6b56d0c719c2021147200653694953723645cf87a9af2"
+    },
+    "frames/pb_supperman_4cut.png": {
+      "size": 810125,
+      "sha256": "289f901426e8cc5b5693d5c6f79c61fff57f4b196d9333d377a2534330000411"
+    },
+    "frames/pb_trung_bac_thao.png": {
+      "size": 164913,
+      "sha256": "e961b6c3459b06b9f76393b29ff8ae3dbebbdd7d2400cf4674933403b43d3dd4"
+    },
+    "frames/pb_vien_hello_kitty.png": {
+      "size": 102810,
+      "sha256": "4f6dbcbd00f94cff629e4cc0eacccd5f5af8ac749a8751d9850e69cfdf4c1665"
+    },
+    "frames/pb_vintage.png": {
+      "size": 1043887,
+      "sha256": "5ed331c374cfbe3b99c7343cfbadd2f779111cf0307d40d894be631e6a3f125d"
+    },
+    "frames/sinh_nh_t_hello_kitty_ho_i_c.png": {
+      "size": 455598,
+      "sha256": "1742f20d3db9a3fcd910c94314bb8838d3bc1881bc229776f4d22574642661ff"
+    },
+    "frames/sticker_b_nh_lu_n_minh_tu.png": {
+      "size": 381256,
+      "sha256": "bd99bd341b3f3cf5ed8eabb703657edeb566349faa005d5ed7252e39c59c94b3"
+    },
+    "icons/cmt_locket.png": {
+      "size": 6221,
+      "sha256": "34bc71d568368d03104e5dfbd428e9d7398d8e77f34b9a7211d0efddee12c1a4"
+    },
+    "icons/frame_ba_khi.png": {
+      "size": 42889,
+      "sha256": "75230484e9a3ad09ec0ff4397bf43bf07c534b3ba6d7b16c0a056163657c2a34"
+    },
+    "icons/hom_nay_an_gi.png": {
+      "size": 60948,
+      "sha256": "d7634a2b160ec21c821c838003203b87e50bdb47601caa38718e81f71b26bedb"
+    },
+    "icons/khung_anh_o_kitty_v_sao.png": {
+      "size": 12109,
+      "sha256": "cc0c82b00cbc9bacffeb33b9dfca05724c6774417a0deeb6c0b468dbac75a6a4"
+    },
+    "icons/khung_doraemon_shinchan_kitty.png": {
+      "size": 28620,
+      "sha256": "c1d1f27328e216981d37653b79fdc887cece06144e7e36b52a9f701918c73e68"
+    },
+    "icons/khung_hello_kitty_h_ng_pastel.png": {
+      "size": 29442,
+      "sha256": "161c4df2f8d8e03968dc5215557c9d5d09d1ef7dd2b293f224a00d9d2ce63302"
+    },
+    "icons/khung_hello_kitty_pastel_ng_t_ng_o.png": {
+      "size": 25221,
+      "sha256": "4cd81dd10f5228d712fad3d08503b860419615562c9aec7386c01b3e1cd7c1a4"
+    },
+    "icons/khung_kh_ng_gian_xanh_pastel.png": {
+      "size": 11606,
+      "sha256": "92c0e667472a529ee19d5ee25e66605bd0406c18b78d518a321d6b08b90d78ec"
+    },
+    "icons/khung_nh_hoa_pastel_vi_n_xanh_m_nh.png": {
+      "size": 16834,
+      "sha256": "f38d21bedcb7bdb573631fd07e21b20f140b77e1af5b4048bb3e0fa799f435b5"
+    },
+    "icons/khung_nh_n_pastel_vi_n_ren.png": {
+      "size": 21892,
+      "sha256": "8ad09866bc898abe09c9d77e03c3eacbbb1c64c9f40f49c285d70d3b862a9377"
+    },
+    "icons/khung_nh_pastel_vi_n_s_h_i_c_u.png": {
+      "size": 14919,
+      "sha256": "ecba3fb05afa6a354ffc229a8eb21b4c8cd3df3702022fdee365a23e8c05e1ec"
+    },
+    "icons/khung_nh_shin_chan_vi_n_m_nh.png": {
+      "size": 23482,
+      "sha256": "27bf8cc16b8082c58b1144a30ca8eb03667cdb2827e709fc67a3f8da96cd96d5"
+    },
+    "icons/khung_nh_vu_ng_m_ng_nh_n_b_c.png": {
+      "size": 24800,
+      "sha256": "363498d1236a99dec3e36deec726f51336f0f25cb221eac4f59094495baef43b"
+    },
+    "icons/khung_vu_ng_ng_i_sao_h_ng_pastel.png": {
+      "size": 19178,
+      "sha256": "bcf843fb1cb8c4fccc477b6e2a9e493f428118c53176a29d38ab6ba1585e13b1"
+    },
+    "icons/khung_xanh_v_tay_sao_v_ng.png": {
+      "size": 12997,
+      "sha256": "a3cd3295357ce1bfaff9dcbc815e8add6941f501f94292e84a1ba6bdbffca0cc"
+    },
+    "icons/pb_cortis_4cut.png": {
+      "size": 35119,
+      "sha256": "2745f45a2d0695c2b04e6acc7f65c0d94b043d496535e36910fdefc628aeb8d3"
+    },
+    "icons/pb_cortis_v1.png": {
+      "size": 23766,
+      "sha256": "c43c3298a48b5b831efe3122f9985ea088d08e9d82f28b520ca0ab16141719dd"
+    },
+    "icons/pb_cortis_v2.png": {
+      "size": 36957,
+      "sha256": "51d7188026bf0fd50257f10d9b48e9cd3b14743b1c7220e04edc54d90039c7bc"
+    },
+    "icons/pb_denim_ripped_2x2.png": {
+      "size": 40546,
+      "sha256": "c00083bf50779df4e1bd6fd0758640cf663d72e96c0654209e52a6ced334a0da"
+    },
+    "icons/pb_ech_xanh.png": {
+      "size": 39789,
+      "sha256": "e30c3afc85721b420777d146271f041bce79e546c458a8a080f2746d4f542e85"
+    },
+    "icons/pb_galaxy.png": {
+      "size": 38269,
+      "sha256": "a157bb95c91f3c19f2e3f647d5111208bcdbce8c3c42951ec94f74ffd0fa5b45"
+    },
+    "icons/pb_holo_4cut.png": {
+      "size": 40108,
+      "sha256": "0d085cca1e3e362bd503538a2deb6c4ae68bad8e730ea4f0eac8fce5af3c3075"
+    },
+    "icons/pb_meo_dang_yeu_4cut.png": {
+      "size": 31108,
+      "sha256": "06cbe71faf98453d3310bae9b223ba395065e98f4caef37e2f537e0b57f06560"
+    },
+    "icons/pb_photobooth_4cut.png": {
+      "size": 29967,
+      "sha256": "455d5e9c3da895d2b8dd2ba5ee8acf2d31e464266bcff21b98f0d2480ed78463"
+    },
+    "icons/pb_photobooth_classic.png": {
+      "size": 15517,
+      "sha256": "a7610582821ef3af3485b32e175026109810b52d0da4b4f61bdd39b40a73bcb7"
+    },
+    "icons/pb_photobooth_cute.png": {
+      "size": 29241,
+      "sha256": "cc4778f16bf3d67c77ff2f1f57a34a8c1ff889271780096b9cb51da81a7947fc"
+    },
+    "icons/pb_photobooth_hello_kitty.png": {
+      "size": 25532,
+      "sha256": "f2f7f4427889b780e0a1e3ef256bd20903ec6aa82664419de378fa91a709e9d2"
+    },
+    "icons/pb_ripped_paper_4cut.png": {
+      "size": 40065,
+      "sha256": "a6513db627f02c4c8cd945359fd1dfbd8b43a6ffe324d6ffb17ab48604953930"
+    },
+    "icons/pb_scrapbook_ripped_4cut.png": {
+      "size": 45257,
+      "sha256": "313c1367a0793a29e580777fb038c941b93db3c47555c51192dbea19a80d761f"
+    },
+    "icons/pb_shinchan_4cut.png": {
+      "size": 38388,
+      "sha256": "a9a49abbc109f5d84eb6a842505c9e12dfe388a83da840ab75eca664d2acaf4c"
+    },
+    "icons/pb_single_denim_ripped.png": {
+      "size": 45501,
+      "sha256": "0264a9d3cd14151f8162ed149b0442d02bc6ee90ae50eb1443e27b4de665a927"
+    },
+    "icons/pb_single_film_nostalgia.png": {
+      "size": 38776,
+      "sha256": "8bad6dff4a46b63c6cf904c2c861f9b04500522fa560ad71e68e9e142c55bc10"
+    },
+    "icons/pb_single_y2k_silver_holo.png": {
+      "size": 39314,
+      "sha256": "e02ecff4d60cad3be5e98389b5449693673c9e7e671bb5d419cbee757a021615"
+    },
+    "icons/pb_strawberry.png": {
+      "size": 39105,
+      "sha256": "accf81d7b06afaea011585b72097f4165132820df06fdf17da5f4815d4b54544"
+    },
+    "icons/pb_supperman_4cut.png": {
+      "size": 34358,
+      "sha256": "130487fb69b2426190a28e3b5bafe9f990cbbf10ba0021086174c7c63495e549"
+    },
+    "icons/pb_trung_bac_thao.png": {
+      "size": 36937,
+      "sha256": "8c843529050d0d855af7dcc1affa1c5ea97e67ea31f640266330315be254ea32"
+    },
+    "icons/pb_vien_hello_kitty.png": {
+      "size": 26411,
+      "sha256": "416b74c6a3f6dc025f1575e6ac51142679767b125c3d8c2813942a22e3f19559"
+    },
+    "icons/pb_vintage.png": {
+      "size": 38410,
+      "sha256": "8bb12ba0e7a07d412212ffd82e5d916951bb3e9594f41f6f20f3992d867dfc50"
+    },
+    "icons/sinh_nh_t_hello_kitty_ho_i_c.png": {
+      "size": 17933,
+      "sha256": "ed5123c34b14b2dc3db6a9525a1887f2ae0f22abe9dc720fd5af2d9f901689a5"
+    },
+    "icons/sticker_b_nh_lu_n_minh_tu.png": {
+      "size": 5185,
+      "sha256": "1fe63e0fe82411a6d1897c646dacb3e46845c70f20f1224b12125f563f87a3e9"
+    },
+    "widget/daily/frame-fri-640.png": {
+      "size": 390651,
+      "sha256": "ba3a1872c80784c1cac24295040c31bd0098884e31815f83a0760bc87ea2dde0"
+    },
+    "widget/daily/frame-mon-640.png": {
+      "size": 477598,
+      "sha256": "9e23aaa556da6a8ac390d40de369095a3028b0d302a4ecb5ea931d8207cabcd5"
+    },
+    "widget/daily/frame-sun-640.png": {
+      "size": 431822,
+      "sha256": "2cc0f236071e7a9d127f10161860b148601e56010f902fd11a97a814139eb311"
+    },
+    "widget/daily/frame-thu-640.png": {
+      "size": 528351,
+      "sha256": "7082f148e498b090acd2990b23e26e503dc0fd3a280e86b0cb3de5c4dfaf9517"
+    },
+    "widget/daily/frame-tue-640.png": {
+      "size": 1115,
+      "sha256": "3924575580e7b987e65ce7de63a3a51655e9c2abaafdf76d204174d1992c8a04"
+    },
+    "widget/daily/frame-wed-640.png": {
+      "size": 602882,
+      "sha256": "e7dfe697cafe40cb1978056231ec7c51cebd2b0a664e33e8ac461fd9e1a62b38"
+    },
+    "widget/daily/Shin-chan-1.png": {
+      "size": 424709,
+      "sha256": "57673a5f55090151a4202fca7f49a7d10eb05292e368ef21ad859f1fe1d99231"
+    },
+    "widget/frame_citopia_y2k.png": {
+      "size": 52794,
+      "sha256": "bb078c1b1091599eb9d5c5e914e60019c3bad303028d97a867c4bed3e7d1c451"
+    },
+    "widget/frame_kitty_shinchan.png": {
+      "size": 40274,
+      "sha256": "78f8f91ad6f903db74c9f9a54c555930c3b760026b6777874ec48e70033b7fd5"
+    },
+    "widget/frame_lowg_l2k.png": {
+      "size": 45504,
+      "sha256": "acb437f4d0d19bfa1fb20c7391b42064c56f2a1f1083a632d5bf2cc771b91ee5"
+    },
+    "widget/frame_royal_gold.png": {
+      "size": 294938,
+      "sha256": "bc0eaccfa005614127408461647ab032bdccc2b88b3a4f9e0a01c0a639b17efc"
+    },
+    "widget/locket_gold.jpg": {
+      "size": 341539,
+      "sha256": "f91b7aec1a4774904787bd7fe02422b652f6bdf90d53417505662568090648b0"
+    },
+    "stickers/stk_dio_bearded.png": {
+      "size": 32729,
+      "sha256": "9cfdbf6ed8e9be34d3a6c119ef924a782570cf8346c8cdbe25a98980994fda1b"
+    },
+    "stickers/stk_dio_bleached_hair.png": {
+      "size": 41532,
+      "sha256": "0565cdd15d442d325bdb1b47a308d5a16d95b9b041a1f644dfe1053c1e0bbdfd"
+    },
+    "stickers/stk_dio_bob.png": {
+      "size": 47190,
+      "sha256": "1d89d4ab44cfd528c7f6150880ebbe372b8cbaaaa81a9865068d9048baff0201"
+    },
+    "stickers/stk_dio_bowling_ball.png": {
+      "size": 32850,
+      "sha256": "fd910141517c897604f72c6b117ce75f1aa02b5fef5f4760cd67b4aab55d5b19"
+    },
+    "stickers/stk_dio_braces.png": {
+      "size": 26822,
+      "sha256": "35b899dd760ff62c45aece8cecd98d994fbc1e0ad8a0b23feb6f785b277b4148"
+    },
+    "stickers/stk_dio_buns.png": {
+      "size": 37589,
+      "sha256": "80f2b6be54645a7a2b7135034e92d26b8e8535db8905d3eabab53a42caf7b159"
+    },
+    "stickers/stk_dio_bye_brows.png": {
+      "size": 39221,
+      "sha256": "8eaf0a974402177dd1ec4fffee5b2a41fcb6d3400e38450a3e4f735e9c8424c6"
+    },
+    "stickers/stk_dio_cash.png": {
+      "size": 35622,
+      "sha256": "a6f68aa451a0272ebea7565421457404c6e2a7775876f40f7da5b4d508dd2b6d"
+    },
+    "stickers/stk_dio_clown.png": {
+      "size": 40725,
+      "sha256": "b2f5544fab26652bc0d30bddda91497bfb9e986e1b8f63cd34a27b688e6c0664"
+    },
+    "stickers/stk_dio_cowboy.png": {
+      "size": 39332,
+      "sha256": "61bdd9313a3ef601de7fe28f2c833eabfda728ff2df5022573fdbd529e2332cb"
+    },
+    "stickers/stk_dio_cutesy.png": {
+      "size": 41983,
+      "sha256": "0507ef0f7e541e06690aaab3fe8369fb491850ba87846f0df77eba00282298dc"
+    },
+    "stickers/stk_dio_disco.png": {
+      "size": 36921,
+      "sha256": "abc771a51518de956b17a3c92f30cd18f0fc4212fdcf53a2a9201458ccc1b1eb"
+    },
+    "stickers/stk_dio_easter_bunny.png": {
+      "size": 34190,
+      "sha256": "545ce4739bd068fea92fbf2348310a0a5b9b063e8952af0f1f35c6089e000d00"
+    },
+    "stickers/stk_dio_easter_chick.png": {
+      "size": 34810,
+      "sha256": "f90b3146c5622537e40fac5e4003695298d354866e84b7a86775c884bf737674"
+    },
+    "stickers/stk_dio_elf.png": {
+      "size": 38070,
+      "sha256": "e2c694beed2e2bd5a7fba0a7bf6b239a694e88071691dc2298b36ae015409e33"
+    },
+    "stickers/stk_dio_flower_crown.png": {
+      "size": 43175,
+      "sha256": "5493312318e58adb72b1bd70fd8c181a65db1985f169417588b1f7ca289c8a4b"
+    },
+    "stickers/stk_dio_frosty.png": {
+      "size": 40055,
+      "sha256": "538ea38f2c11f76bdd31fb91b24ca898ba74c554cbda803c47e4b020ff92d1d2"
+    },
+    "stickers/stk_dio_giraffe.png": {
+      "size": 88862,
+      "sha256": "255622fdfa8777e6694850853611bc2689d2636a26855fc981e93c09f93aace3"
+    },
+    "stickers/stk_dio_happy_birthday.png": {
+      "size": 57813,
+      "sha256": "1b945c174915d5eda178f612796723636e029e4c0bbb2bd474415e8c5e21a85b"
+    },
+    "stickers/stk_dio_influencer.png": {
+      "size": 56793,
+      "sha256": "6e18b7ef82f1103d561d143fc211d8e185874432b188257916ac79ef5569cc98"
+    },
+    "stickers/stk_dio_leprechaun.png": {
+      "size": 96808,
+      "sha256": "0f98dcf8a438ffbd2147ca7175e6d5513c3d102771d50be33977abe79f6ed593"
+    },
+    "stickers/stk_dio_looksmaxing.png": {
+      "size": 75524,
+      "sha256": "2ebad78c1e1f8e93a2c768e9d454f56c55630accc42b6e9e09749f1c7828254d"
+    },
+    "stickers/stk_dio_love_bug.png": {
+      "size": 44578,
+      "sha256": "1bfc02c4ef9b333ea53b620cad1446f06b49fa20e7694f274a972faf48b11683"
+    },
+    "stickers/stk_dio_lucky_face.png": {
+      "size": 56212,
+      "sha256": "dfa2dc9e6d1af69ee1aea981b73a9111256fc0542612a2824ad9172836464e4d"
+    },
+    "stickers/stk_dio_mohawk.png": {
+      "size": 34720,
+      "sha256": "baa6159ca12e4204535ddf682a75baec966ffed239432e4e7212ba45d3735b6a"
+    },
+    "stickers/stk_dio_orange_wig.png": {
+      "size": 40742,
+      "sha256": "3320f5b13ad2c7060a4370c11b6d904f26a14786214bf768be91e59800449fed"
+    },
+    "stickers/stk_dio_pm2.png": {
+      "size": 27606,
+      "sha256": "fe2723d1ed0cdaa42cedd9532d55c9a5ce0631251fed55bda38a23650808bc23"
+    },
+    "stickers/stk_dio_princess.png": {
+      "size": 27920,
+      "sha256": "b3a8f49e4da65f16b9c4532a48b479703b172e6da31d0b9495a8b49ecb85ecb2"
+    },
+    "stickers/stk_dio_santa.png": {
+      "size": 71694,
+      "sha256": "764cec959c99196f6ced261cdb54488c56e7b8063c8b7bc546a67bc7e92ad6b7"
+    },
+    "stickers/stk_dio_slimed.png": {
+      "size": 74003,
+      "sha256": "c3778ff87cd931cd18a40ef186026814ca0d0181938707f3cb2b0ad832af4e14"
+    },
+    "stickers/stk_dio_sticker_face.png": {
+      "size": 67736,
+      "sha256": "ba20ca7cd0e9cf5bdbc8d67daec9ba295fcbc74d93864fc7ead7d2657e8b084e"
+    },
+    "stickers/stk_dio_sweat_hearts.png": {
+      "size": 44269,
+      "sha256": "036ca77f6a73a3c8bd90a1ce94e92bebba80d5cda8d409ac7852746df95b3b81"
+    },
+    "stickers/stk_dio_tatted.png": {
+      "size": 107941,
+      "sha256": "a73de88976fb8e204ac12b21ccc6799250457226c97277a5959b908252665118"
+    },
+    "stickers/stk_dio_toothless.png": {
+      "size": 68949,
+      "sha256": "3023b8a1aa11f3d0c43d4f064a47618dc582ae6e7383867a3eb46ea5fb0247fb"
+    },
+    "stickers/stk_dio_wedding.png": {
+      "size": 29809,
+      "sha256": "ccd2eb49eaf4644e57f53c6d03394f35cab8be065b7c846d95977673be2add10"
+    },
+    "stickers/stk_gojo_satoru.png": {
+      "size": 358473,
+      "sha256": "a4f86101a4b13ecbace621f8807fbe3b55fa73779a1229f9d76ad5bb02184436"
+    },
+    "stickers/stk_jollibee.png": {
+      "size": 171353,
+      "sha256": "4c8c6730f35f9cad21c158120a8071214b0473bf79fec0b255e01dadc964368a"
+    },
+    "stickers/stk_mu_ngu_khoc.png": {
+      "size": 107484,
+      "sha256": "5e724e4887339c8590ca61c513a8f6a88c28828e7defc8d37e45aeeb6d100e8e"
+    },
+    "stickers/stk_nak_ve_than.png": {
+      "size": 168043,
+      "sha256": "a325fb512697c6faf4a109402a9e3d016fd351ddb15d6900a3dc4ef978711483"
+    },
+    "stickers/stk_shopee_food.png": {
+      "size": 226590,
+      "sha256": "0e41710cd4460f9b2d385c49ae1d82f93296e276c923d5c177c9b3b758a3b29c"
+    },
+    "stickers/stk_tai_tho.png": {
+      "size": 151242,
+      "sha256": "7c552a62cb423d1898b232c55ac62fd30bed1c1d8ec55d25552273ad7e0a94af"
+    }
+  }
+}
